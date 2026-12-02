@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez NetShield pour discuter de vos besoins en cybersécurité et infrastructure IT.">
+  <title>NetShield | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 4.5.2 (charge avant notre feuille de style) -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-header">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html"><span class="brand-icon">N</span> NET<span>SHIELD</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          </ul>
+          <a class="nav-cta" href="contact.html">Parlons de votre projet <span>↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="container">
+        <div class="eyebrow"><span class="pulse"></span> CONTACTEZ-NOUS</div>
+        <h1>Parlons de votre<br><span>sécurité numérique.</span></h1>
+        <p>Une question, un projet ou un besoin spécifique ? Notre équipe est à votre écoute.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 contact-info mb-5 mb-lg-0">
+            <div class="eyebrow">RESTONS EN CONTACT</div>
+            <h2>Nous sommes là pour vous aider.</h2>
+            <p>Décrivez-nous votre besoin. Nous vous répondrons dans les meilleurs délais pour échanger sur les solutions possibles.</p>
+            <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>ADRESSE</small><strong>Bab Ezzouar<br>Alger, Algérie</strong></div></div>
+            <div class="contact-detail"><span class="detail-icon">☎</span><div><small>TÉLÉPHONE</small><strong>+213 775 498 366</strong></div></div>
+            <div class="contact-detail"><span class="detail-icon">✉</span><div><small>E-MAIL</small><strong>Support.Contact@netshield.dz</strong></div></div>
+            <div class="contact-note"><span>i</span> Ces coordonnées sont fictives et utilisées pour ce projet universitaire.</div>
+          </div>
+          <div class="col-lg-7">
+            <!-- QUESTION 3 : le formulaire envoie maintenant ses données au serveur
+                 action="/contact"  -> route POST /contact de app.js
+                 method="POST"      -> les données voyagent dans le corps de la requête
+                 Chaque champ a un attribut "name" : c'est la clé reçue dans req.body -->
+            <form class="contact-form" id="contactForm" action="/contact" method="POST">
+              <h3>Envoyez-nous un message</h3>
+              <p>Les champs marqués d'un * sont obligatoires.</p>
+              <div class="form-group">
+                <label for="name">Nom complet *</label>
+                <input id="name" name="name" type="text" class="form-control" placeholder="Entrez votre nom" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Adresse e-mail *</label>
+                <input id="email" name="email" type="email" class="form-control" placeholder="exemple@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="subject">Sujet</label>
+                <input id="subject" name="subject" type="text" class="form-control" placeholder="Objet de votre demande">
+              </div>
+              <div class="form-group">
+                <label for="message">Votre message *</label>
+                <textarea id="message" name="message" class="form-control" rows="5" placeholder="Décrivez votre besoin ou votre projet..." required></textarea>
+              </div>
+              <button class="btn btn-primary submit-btn" type="submit">Envoyer le message <span>→</span></button>
+              <!-- QUESTION 3 : messages affichés après l'envoi (selon ?statut=... dans l'URL) -->
+              <div id="formSuccess" class="alert alert-success d-none" role="alert">Merci ! Votre message a bien été enregistré dans notre base de données.</div>
+              <div id="formError" class="alert alert-danger d-none" role="alert">Envoi refusé : vérifiez le nom, l'adresse e-mail et le message.</div>
+              <small class="form-note">Les messages sont enregistrés dans une base de données SQL (SQLite).</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-icon">N</span> NET<span>SHIELD</span></a>
+      <p>Protéger vos réseaux, sécuriser votre avenir.</p>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between">
+        <span>© 2026 NetShield. Tous droits réservés.</span>
+        <span>Cybersécurité · Réseaux · Infrastructures IT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // QUESTION 3 : l'ancien script bloquait l'envoi (e.preventDefault) pour une simple démo.
+    // Il est supprimé : le formulaire est maintenant réellement envoyé au serveur.
+    // Après l'enregistrement, le serveur redirige vers /contact?statut=ok (ou ?statut=erreur) :
+    // ce petit script lit ce paramètre et affiche l'alerte correspondante.
+    var statut = new URLSearchParams(window.location.search).get('statut');
+    if (statut === 'ok') document.getElementById('formSuccess').classList.remove('d-none');
+    if (statut === 'erreur') document.getElementById('formError').classList.remove('d-none');
+  </script>
+</body>
+</html>

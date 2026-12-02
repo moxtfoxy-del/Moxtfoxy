@@ -1,0 +1,6 @@
+# Dépendances (réinstallées avec npm install)
+node_modules/
+# QUESTION 3 : fichier de la base de données (créé automatiquement au démarrage)
+data/
+# QUESTION 4 : fichiers locaux de Firebase
+.firebase/

@@ -1,0 +1,20 @@
+{
+  "name": "netshield-site",
+  "version": "1.0.0",
+  "description": "TP1 Technologies du Web - site NetShield (HTML, CSS, Bootstrap) servi par Node.js et Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "verifier": "node verifier-bd.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

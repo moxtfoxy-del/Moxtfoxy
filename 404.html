@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  =====================================================================
+  QUESTION 1 : Page d'erreur 404 personnalisée
+  ---------------------------------------------------------------------
+  Cette page est envoyée par le serveur Express (app.js) avec le code
+  d'état HTTP 404 pour toute URL qui ne correspond à aucune route.
+  Elle reprend le design NetShield (même en-tête, même pied de page).
+
+  Elle est aussi réutilisée automatiquement pour la QUESTION 4 :
+   - GitHub Pages et Firebase affichent "404.html" tout seuls ;
+   - Apache (ErrorDocument) et Nginx (error_page) sont configurés
+     dans le dossier deploy/ pour l'utiliser.
+
+  Les liens commencent par "/" (chemins absolus) : ainsi le style
+  s'affiche même pour une URL profonde comme /a/b/c.
+  =====================================================================
+-->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetShield | Page introuvable (404)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-header">
+      <div class="container">
+        <a class="navbar-brand brand" href="/"><span class="brand-icon">N</span> NET<span>SHIELD</span></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Afficher le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ml-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="/">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="/contact.html">Contact</a></li>
+          </ul>
+          <a class="nav-cta" href="/contact.html">Parlons de votre projet <span>↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- QUESTION 1 : contenu de la page d'erreur -->
+    <section class="page-hero error-hero">
+      <div class="container text-center">
+        <div class="eyebrow"><span class="pulse pulse-error"></span> ERREUR 404</div>
+        <div class="error-code">404</div>
+        <h1>Page <span>introuvable.</span></h1>
+        <p class="mx-auto">La page que vous cherchez n'existe pas, a été déplacée ou l'adresse est mal saisie.</p>
+        <div class="hero-actions justify-content-center mt-4">
+          <a class="btn btn-primary" href="/">Retour à l'accueil <span>→</span></a>
+          <a class="text-link" href="/contact.html">Nous contacter <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="/"><span class="brand-icon">N</span> NET<span>SHIELD</span></a>
+      <p>Protéger vos réseaux, sécuriser votre avenir.</p>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between">
+        <span>© 2026 NetShield. Tous droits réservés.</span>
+        <span>Cybersécurité · Réseaux · Infrastructures IT</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
